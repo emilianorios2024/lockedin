@@ -1,0 +1,500 @@
+   22  pwd
+   23  git clone ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICFvHaxvr38GPHzyFy58uV+L4KuZOa/yMUOjbBD1EFYe emiliano@alexandrite
+   24  git clone git@github.com:emilianorios2024/UTCStesting.git
+   25  pwd
+   26  git clone git@github.com:emilianorios2024/UTCStesting.git
+   27  git clone git@github.com:emilianorios2024/UTCStesting.git
+   28  ls
+   29  cd UTCStesting
+   30  pwd
+   31  bash
+   32  ls
+   33  make
+   34  make
+   35  make
+   36  make
+   37  ls
+   38  cd UTCStesting
+   39  make
+   40  ./mini_ci testcases/basic_add.s
+   41  make check
+   42  make clean
+   43  ./mini_ci testcases/basic_add.s
+   44  bash
+   45  ./mini_ci testcases/basic_add.s
+   46  ./mini_ci testcases/basic_add.s
+   47  ./mini_ci testcases/basic_add.s
+   48  ./mini_ci testcases/basic_add.s
+   49  ls
+   50  make
+   51  ls
+   52  ./mini_ci testcases/basic_add.s
+   53  make debug
+   54  make clean
+   55  make debug
+   56  gdb mini_ci
+   57  make clean
+   58  make
+   59  ./mini_ci testcases/basic_add.s
+   60  make cleanmake clean
+   61  make clean
+   62  make
+   63  make
+   64  make clean
+   65  make debug
+   66  ./mini_ci testcases/basic_add.s
+   67  ./mini_ci testcases/basic_add.s
+   68  ./mini_ci testcases/basic_div.s
+   69  ./mini_ci_reference/basic_div.s
+   70  ./mini_ci_reference basic_div.s
+   71  ./mini_ci_reference/basic_div.s
+   72  make 
+   73  ./mini_ci_reference testcases/basic_div.s
+   74  mini_ci_reference testcases/basic_div.s
+   75  ./mini_ci_reference testcases/basic_div.s
+   76  make clean
+   77  make debug
+   78  make check
+   79  ls
+   80  cd UTCStesting/
+   81  ls
+   82  make
+   83  make clean
+   84  make 
+   85  make clean
+   86  make
+   87  ./mini_ci_reference
+   88  ls -l mini_ci_reference
+   89  chmod +x mini_ci_reference
+   90  ./mini_ci_reference
+   91  make check
+   92  make clean
+   93  make debug
+   94  mini_ci testcases/basic_sub.s
+   95  mini_ci testcases/err_ops.s
+   96  make clean
+   97  make debug
+   98  gdb
+   99  gdb mini_ci
+  100  mini_ci testcases/err_ops.s
+  101  make cleanmak
+  102  make clean
+  103  make 
+  104  mini_ci testcases/err_ops.s
+  105  make check
+  106  make cleanA
+  107  make debug
+  108  gdb mini_ci
+  109  make clean
+  110  make
+  111  mini_ci testcases/err_ops2.s
+  112  make clean
+  113  make
+  114  mini_ci testcases/err_ops2.s
+  115  make check
+  116  history 
+  117  hisotry > logfile.txt
+  118  history > logfile.txt
+  119  ls
+  120  echo logfile.txt 
+  121  cat logfile.txt 
+  122  make clean
+  123  make debug
+  124  gdb
+  125  git status
+  126  git add .
+  127  git status
+  128  git commmit -m "finished"
+  129  git commit -m "finished"
+  130  git status
+  131  git push
+  132  cd ..
+  133  cd UTCStesting/
+  134  git log
+  135  ls
+  136  cd UTCStesting/
+  137  cd ..
+  138  rm -rf UTCStesting
+  139  ls
+  140  ls
+  141  pwd
+  142  touch ~/.gdbinit
+  143  ls
+  144  ls -a
+  145  echo set history save on > ~/.gdbinit
+  146  cat ~/.gdbinit
+  147  ls
+  148  ls -a
+  149  cat ~/.gdbinit
+  150  mkdir versionb
+  151  cd versionb/
+  152  pwd
+  153  git clone git@github.com:emilianorios2024/test-1.git
+  154  ls
+  155  cd test-1/
+  156  ls
+  157  ls
+  158  cd
+  159  ls
+  160  pwd
+  161  cd versionb/
+  162  ls
+  163  cd test-1/
+  164  ls
+  165  cd mastery-version-b-master/
+  166  ls
+  167  ls
+  168  make
+  169  cd test-1/
+  170  cd test-1/
+  171  make
+  172  cd test-1/
+  173  pwd
+  174  ls
+  175  cd test-1/
+  176  ls
+  177  cd mastery-version-b-master/
+  178  make
+  179   ./mini_ci testcases/basic_add.s
+  180  make check
+  181  chmod +x mini_ci_reference
+  182  ls -a
+  183  ls -l
+  184  make clean
+  185  make
+  186  make check
+  187  make clean
+  188  make debug
+  189  gdc mini_ci
+  190  clear
+  191  gdb mini_ci
+  192  make
+  193  ./mini_ci
+  194  ./mini_ci testcases/basic_add.s
+  195  make
+  196  ./mini_ci testcases/basic_add.s
+  197  make check
+  198  cd ..
+  199  rm -rf test-1
+  200  ls
+  201  cd ..
+  202  rm -rf test-1
+  203  cd
+  204  git clone git@github.com:CS429-FA2025/shared-repo-version-b-emilianorios2024.git
+  205  git remote -v
+  206  make trex
+  207  make stego
+  208  make trex
+  209  make trex
+  210  git remote -v
+  211  make stego
+  212  make trex
+  213  orderlogs testcases/all_new
+  214  ./orderlogs testcases/all_new
+  215  ls
+  216  ./BIN_DIR testcases/all_
+  217  cd bin
+  218  ls
+  219  make
+  220  make trex
+  221  ls
+  222  ./orderlogs testcases/all_new
+  223  cd ..
+  224  ls
+  225  cd bin/
+  226  ls
+  227  ./orderlogs
+  228  ./orderlogs -f testcases/all_new
+  229  ./orderlogs -f
+  230  ./orderlogs -f all_new
+  231  ./orderlogs -f
+  232  make clean
+  233  cd ..
+  234  make spinosaurus
+  235  make trike
+  236  gdc orderlogs
+  237  gdc reorder.c
+  238  ls
+  239  cd bin
+  240  ls
+  241  cd ..
+  242  bin orderlogs testcases/all_new
+  243  ls -l
+  244  cd bin
+  245  ls -l
+  246  ./orderlogs
+  247  ./orderlogs testcases/all_new
+  248  -f ./orderlogs testcases/all_new
+  249  history > shell_logs.txt
+  250  cat shell_logs.txt
+  251  git status
+  252  git add .
+  253  git status
+  254  git add .
+  255  git commit -m "a"
+  256  git push
+  257  cd ..
+  258  /..
+  259  cd ..
+  260  rm -rf shared-repo-version-b-emilianorios2024/
+  261  ls
+  262  git clone git@github.com:emilianorios2024/bruh.git
+  263  ls
+  264  cd bruh
+  265  ls
+  266  history
+  267  git status
+  268  git add .
+  269  git status
+  270  git commited -m "yay"
+  271  git commit -m "yay"
+  272  git status
+  273  git push
+  274  git clone git@github.com:emilianorios2024/bruh2.git
+  275  ls
+  276  cd bruh2
+  277  ls
+  278  cd mastery-version-beta-master/
+  279  ls
+  280  cd mastery-version-beta-master/
+  281  ls
+  282  pwd
+  283  ls
+  284  clear
+  285  ls
+  286  make moana
+  287  ./bin/second_trie
+  288  ./bin/second_trie -f testcases/dinosaurs.in 
+  289  ./bin/second_trie -f testcases/dinosaurs.in 
+  290  ls
+  291  cd mastery-version-beta-master/
+  292  ls
+  293  cd mastery-version-beta-master/
+  294  ls
+  295  ./bin/second_trie -f testcases/dinosaurs.in 
+  296  make tamatoa
+  297  chmod +x trie_ref
+  298  ls - l trie_ref
+  299  ls -l trie_ref
+  300  make tamatoa
+  301  make nalo
+  302  make maui
+  303  gdb bin/second_trie 
+  304  make nalo
+  305  make moana
+  306  ./bin/second_trie -f testcases/dinosaurs.in 
+  307  make nalo
+  308  make moana
+  309  ./bin/second_trie -f testcases/dinosaurs.in 
+  310  make tamatoa
+  311  history > shell_logs.txt
+  312  git add .
+  313  git status 
+  314  git commit -m "done 2"
+  315  git status
+  316  git push
+  317  ls
+  318  git clone git@github.com:emilianorios2024/bruh3.git
+  319  ls
+  320  make snow
+  321  make grumpy
+  322  chmod +x trie_ref
+  323  make grumpy
+  324  ./bin/second_trie 
+  325  ./bin/second_trie -x testcases/dinosaurs.in 
+  326  make happy
+  327  make doc
+  328  gdb bin/second_trie 
+  329  make happy
+  330  make snow
+  331  ./bin/second_trie -x testcases/dinosaurs.in 
+  332  make happy
+  333  make doc
+  334  gdb bin/second_trie 
+  335  make happy
+  336  make snow
+  337  ./bin/second_trie -x testcases/dinosaurs.in 
+  338  make grumpy
+  339  git status
+  340  git add .
+  341  git status
+  342  git commit -m "yippie:
+  343  git commit -m "yippie"
+  344  git commit -m "yippie"
+  345  git stauts
+  346  git status
+  347  git push
+  348  history > shell_logs.txt
+  349  git stauts
+  350  git add .
+  351  git status
+  352  git commit -m "oops"
+  353  git push
+  354  ls
+  355  git clone git@github.com:CS429-FA2025/se-lab-emi.git
+  356  ls
+  357  cd se-lab-emi/
+  358  make week1
+  359  bin/test-hw
+  360  gdb bin/test-hw
+  361  make clean
+  362  make week1
+  363  bin/test-hw
+  364  make clean
+  365  make week1
+  366  bin/test-hw
+  367  make clean
+  368  make week1
+  369  bin/test-hw
+  370  make clean
+  371  make week1
+  372  bin/test-hw
+  373  make clean
+  374  make week1
+  375  make clean
+  376  make week1
+  377  bin/test-hw
+  378  make clean
+  379  make week1
+  380  bin/test-hw
+  381  bin/test-hw -h
+  382  bin/test-hw -v 1
+  383  make clean
+  384  make week1
+  385  bin/test-hw
+  386  bin/test-hw -v 1
+  387  make clean
+  388  make week1
+  389  bin/test-hw
+  390  make clean
+  391  make week1
+  392  bin/test-hw
+  393  bin/test-hw -v 1
+  394  make clean
+  395  make clean
+  396  make week1
+  397  bin/test-hw -v 1
+  398  bin/test-hw -v 2
+  399  make clean
+  400  make week1
+  401  bin/test-hw
+  402  cd
+  403  ls
+  404  git clone git@github.com:emilianorios2024/fall2025practice.git
+  405  ls
+  406  cd fall2025practice/
+  407  ls
+  408  cd f2025e1-a-master/
+  409  ls
+  410  git remote -v
+  411  make trex
+  412  ls
+  413  make trex
+  414  make stego
+  415  ls
+  416  ls
+  417  cd fall2025practice/
+  418  ls
+  419  cd f2025e1-a-master/
+  420  ls
+  421  make trex
+  422  ls
+  423  cd f2025e1-a-master/
+  424  make trex
+  425  git status
+  426  git pull
+  427  make trex
+  428  make trex
+  429  make stego
+  430  chmod +x ref_order
+  431  make stego
+  432  clear
+  433  ./bin/orderlogs
+  434  ./bin/orderlogs -ftestcases/all_new
+  435  make sponosaurus
+  436  make spinosauras
+  437  make spinosaurus
+  438  make trike
+  439  gdb bin/orderlogs
+  440  make spinosaurus
+  441  make trex
+  442  ./bin/orderlogs -ftestcases/all_new
+  443  make 
+  444  make spinosaurus
+  445  make trex
+  446  gdb bin/orderlogs
+  447  make spinosaurus
+  448  make trike
+  449  gdb bin/orderlogs
+  450  make spinosaurus
+  451  make trike
+  452  ./bin/orderlogs -ftestcases/all_new
+  453  make stego
+  454  ./bin/orderlogs -ftestcases/all_old
+  455  make spinosaurus
+  456  make trike
+  457  gdb bin/orderlogs
+  458  make spinosaurus
+  459  make trex
+  460  make spinosaurus
+  461  make trex
+  462  ./bin/orderlogs -ftestcases/all_old
+  463  make spinosaurus
+  464  make trike
+  465  gdb bin/orderlogs
+  466  make spinosaurus
+  467  make trex
+  468  ./bin/orderlogs -ftestcases/all_old
+  469  make stego
+  470  history > shell_logs.txt
+  471  git status
+  472  git add .
+  473  git status
+  474  git commit -m "done"
+  475  git stauts
+  476  git status
+  477  git psuh
+  478  git push
+  479  ls
+  480  cd se-lab-emi/
+  481  ls
+  482  make
+  483  make week 1
+  484  make week1
+  485  ./bin/test-hw
+  486  git add .
+  487  git stauts
+  488  git status
+  489  git commit -m "week1 done"
+  490  git status
+  491  git push
+  492  ls
+  493  git clone git@github.com:emilianorios2024/lockedin.git
+  494  ls
+  495  cd lockedin/
+  496  ls
+  497  cd f2025e1-b-master/
+  498  ls
+  499  ls
+  500  cd f2025e1-b-master/
+  501  ls
+  502  make trex
+  503  make stego
+  504  chmod +x ref_order
+  505  make stego
+  506  ./bin/orderlogs testcases/all_new
+  507  ./bin/orderlogs -f testcases/all_new
+  508  make spinosaurus
+  509  make trike
+  510  gdb bin/orderlogs
+  511  make spinosaurus
+  512  make trike
+  513  ./bin/orderlogs -f testcases/all_new
+  514  make spinosaurus
+  515  make trike
+  516  gdb bin/orderlogs
+  517  make spinosaurus
+  518  make trex
+  519  ./bin/orderlogs -f testcases/all_new
+  520  make stego
+  521  history > shell_log.txt
